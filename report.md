@@ -93,4 +93,4 @@ Measured with the same code tab 8 runs: drive times from Dijkstra between every 
 
 ## 9. Contributions
 - **Dominic Dionne:** Implemented Parts 1, 2, 3, 7 and 8: the hash index, merge sort and lower-bound binary search, the min-heap with a counter for FIFO tie-breaking, KMP string search, and the brute-force and nearest-neighbor + 2 opt tour solvers. Deployed the app to Streamlit Community Cloud and wrote the README.
-- **Bonnie Yang:** **TODO**
+- **Bonnie Yang:** Implemented Parts 4. 5. 6: for greedy and dynamic programming algorithms that select blood units for a courier cooler. I also ran check_project.py to combined the code and all eight part passed.
